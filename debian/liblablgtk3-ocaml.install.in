@@ -1,0 +1,4 @@
+@OCamlStdlibDir@/stublibs/dlllablgtk3_stubs.so
+@OCamlStdlibDir@/lablgtk3/META
+@OCamlStdlibDir@/lablgtk3/lablgtk3.cma
+DYN: @OCamlStdlibDir@/lablgtk3/lablgtk3.cmxs

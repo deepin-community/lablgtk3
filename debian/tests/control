@@ -1,0 +1,2 @@
+Tests: lablgtk3-dev
+Depends: ocaml-nox, ocaml-findlib, liblablgtk3-ocaml-dev
