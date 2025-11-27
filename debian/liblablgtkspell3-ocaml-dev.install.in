@@ -1,0 +1,8 @@
+@OCamlStdlibDir@/lablgtk3-gtkspell3/*dune*
+@OCamlStdlibDir@/lablgtk3-gtkspell3/*opam*
+@OCamlStdlibDir@/lablgtk3-gtkspell3/*.ml*
+@OCamlStdlibDir@/lablgtk3-gtkspell3/*.cmi
+@OCamlStdlibDir@/lablgtk3-gtkspell3/*.cmt*
+@OCamlStdlibDir@/lablgtk3-gtkspell3/*.a
+OPT: @OCamlStdlibDir@/lablgtk3-gtkspell3/*.cmx
+OPT: @OCamlStdlibDir@/lablgtk3-gtkspell3/*.cmxa

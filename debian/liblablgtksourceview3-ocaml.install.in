@@ -1,0 +1,4 @@
+@OCamlStdlibDir@/stublibs/dlllablgtk3_sourceview3_stubs.so
+@OCamlStdlibDir@/lablgtk3-sourceview3/META
+@OCamlStdlibDir@/lablgtk3-sourceview3/lablgtk3_sourceview3.cma
+DYN: @OCamlStdlibDir@/lablgtk3-sourceview3/lablgtk3_sourceview3.cmxs

@@ -1,0 +1,8 @@
+@OCamlStdlibDir@/lablgtk3-sourceview3/*dune*
+@OCamlStdlibDir@/lablgtk3-sourceview3/*opam*
+@OCamlStdlibDir@/lablgtk3-sourceview3/*.ml*
+@OCamlStdlibDir@/lablgtk3-sourceview3/*.cmi
+@OCamlStdlibDir@/lablgtk3-sourceview3/*.cmt*
+@OCamlStdlibDir@/lablgtk3-sourceview3/*.a
+OPT: @OCamlStdlibDir@/lablgtk3-sourceview3/*.cmx
+OPT: @OCamlStdlibDir@/lablgtk3-sourceview3/*.cmxa
